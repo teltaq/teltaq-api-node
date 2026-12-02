@@ -1,0 +1,26 @@
+{
+  "name": "teltaq-api-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A menu-driven console for the Teltaq Data Plane API (/v1), built on the OpenAI Node SDK",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx src/console.ts",
+    "smoke": "tsx tests/smoke.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "openai": "^7.68.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
